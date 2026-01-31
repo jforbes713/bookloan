@@ -1,0 +1,14 @@
+C:\Users\jorda\OneDrive\Desktop\Projects\LibraryTracker\bin\Debug\net8.0\LibraryTracker.exe
+C:\Users\jorda\OneDrive\Desktop\Projects\LibraryTracker\bin\Debug\net8.0\LibraryTracker.deps.json
+C:\Users\jorda\OneDrive\Desktop\Projects\LibraryTracker\bin\Debug\net8.0\LibraryTracker.runtimeconfig.json
+C:\Users\jorda\OneDrive\Desktop\Projects\LibraryTracker\bin\Debug\net8.0\LibraryTracker.dll
+C:\Users\jorda\OneDrive\Desktop\Projects\LibraryTracker\bin\Debug\net8.0\LibraryTracker.pdb
+C:\Users\jorda\OneDrive\Desktop\Projects\LibraryTracker\obj\Debug\net8.0\LibraryTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jorda\OneDrive\Desktop\Projects\LibraryTracker\obj\Debug\net8.0\LibraryTracker.AssemblyInfoInputs.cache
+C:\Users\jorda\OneDrive\Desktop\Projects\LibraryTracker\obj\Debug\net8.0\LibraryTracker.AssemblyInfo.cs
+C:\Users\jorda\OneDrive\Desktop\Projects\LibraryTracker\obj\Debug\net8.0\LibraryTracker.csproj.CoreCompileInputs.cache
+C:\Users\jorda\OneDrive\Desktop\Projects\LibraryTracker\obj\Debug\net8.0\LibraryTracker.dll
+C:\Users\jorda\OneDrive\Desktop\Projects\LibraryTracker\obj\Debug\net8.0\refint\LibraryTracker.dll
+C:\Users\jorda\OneDrive\Desktop\Projects\LibraryTracker\obj\Debug\net8.0\LibraryTracker.pdb
+C:\Users\jorda\OneDrive\Desktop\Projects\LibraryTracker\obj\Debug\net8.0\LibraryTracker.genruntimeconfig.cache
+C:\Users\jorda\OneDrive\Desktop\Projects\LibraryTracker\obj\Debug\net8.0\ref\LibraryTracker.dll
